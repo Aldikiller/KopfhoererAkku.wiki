@@ -1,5 +1,7 @@
 # Kopfhörer-Akku
 
+<img src="https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/logo.png" width="96" height="96" alt="Kopfhörer-Akku Logo">
+
 Ein kleines Windows-Tool von **Aldikiller**. Es zeigt den Akkustand von bis zu zwei Bluetooth-Kopfhörern neben der Uhr, als Desktop-Widget oder in beiden Ansichten. Kostenlos, ohne Werbung und Open Source.
 
 ## Download
