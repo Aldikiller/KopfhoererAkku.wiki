@@ -10,6 +10,12 @@ Du brauchst Windows 10 ab Version 2004 (Build 19041) oder Windows 11, jeweils in
 
 ![Desktop-Widget](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Widget.png)
 
+## Sprachen
+
+Deutsch bleibt die Standardsprache. Seit Version 1.3.0 enthält derselbe Download außerdem English, Español, Français und Українська. Unter **Einstellungen → Allgemein → Sprache / Language** wählen und speichern.
+
+[Español – Anleitung](https://github.com/Aldikiller/KopfhoererAkku/blob/main/docs/README.es.md) · [Français – Guide](https://github.com/Aldikiller/KopfhoererAkku/blob/main/docs/README.fr.md) · [Українська – Посібник](https://github.com/Aldikiller/KopfhoererAkku/blob/main/docs/README.uk.md)
+
 ## Hilfe
 
 - [[Installation und Bedienung|Anleitung]] – erste Schritte, Symbole und Widget einstellen.
