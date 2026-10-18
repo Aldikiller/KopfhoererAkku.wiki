@@ -2,6 +2,11 @@
 
 [[Startseite|Home]] · [[Problemlösung|Problemloesung]] · [[English|English]]
 
+## Neu in 1.6.1: Direktwahl im Widget
+
+Ein Klick auf Symbol, Namen oder Prozentwert im Desktop-Widget wählt diesen Kopfhörer als Audioausgabe. Das grüne Häkchen zeigt die aktive Ausgabe, auch ohne Gerätesymbole. Ziehen verschiebt das Widget ohne Audio-Wechsel; Doppelklick öffnet nur die Einstellungen. Die Auswahl funktioniert auch bei gesperrter Position. Es gelten dieselben Zuordnungen und derselbe Schalter **Audio-Schnellauswahl** wie im Infobereich.
+
+
 ## Installieren und Geräte auswählen
 
 1. Auf der [Downloadseite](https://github.com/Aldikiller/KopfhoererAkku/releases/latest) den Installer oder die portable ZIP laden.
