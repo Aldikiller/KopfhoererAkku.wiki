@@ -6,10 +6,16 @@
 
 1. Prüfen, ob beide Kopfhörer eingeschaltet und in Windows verbunden sind.
 2. In den Einstellungen des Tools beide Geräte einzeln auswählen und **Übernehmen** anklicken. Bei mehreren Einträgen den mit Akkuwert verwenden.
-3. Das nächste Abfrageintervall abwarten. Nach Standby bei Bedarf die Kopfhörer erneut verbinden.
+3. Nach Standby oder einer Verbindungsänderung die kurzen Wiederholungsabfragen abwarten. Falls weiterhin Werte fehlen, in der Geräteübersicht **Jetzt aktualisieren** wählen und bei Bedarf die Kopfhörer erneut verbinden.
 4. Im ausgeblendeten Windows-Infobereich unter **^** nachsehen. Möglicherweise ist das zweite Symbol dort. Prüfe auch, ob als Anzeige nur das Widget gewählt ist.
 
 Das Tool liest Werte, die Windows und der Bluetooth-Treiber liefern. Es kann fehlende Akkuwerte nicht selbst messen. Auch bei funktionierender Audioverbindung muss deshalb kein Akkuwert verfügbar sein. Werte können gerundet oder verzögert sein.
+
+## Neu in 1.4.0
+
+Ein Klick auf ein Akkusymbol im Infobereich öffnet die Geräteübersicht. Ein Doppelklick öffnet weiterhin die Einstellungen. Beide Geräte haben eigene Abfragezeiten. Frühere Werte sind nach einer Trennung als nicht aktuell erkennbar. Nach Standby, Entsperren und Bluetooth-Verbindungsänderungen erfolgen mehrere kurze Wiederholungsabfragen.
+
+Windows kann Akkuwerte zwischenspeichern. Die angezeigte Zeit bezeichnet die letzte Windows-Abfrage, keine bestätigte neue Messung am Kopfhörer.
 
 ## Was die Anzeige bedeutet
 
@@ -21,7 +27,7 @@ Das Tool liest Werte, die Windows und der Bluetooth-Treiber liefern. Es kann feh
 | Gelb | Verbindung derzeit unklar; eine Zahl kann ein gespeicherter Wert sein |
 | ? oder – | Status oder Akkuwert fehlen |
 
-Fahre mit der Maus über das Symbol, um Gerätename und Status zu sehen.
+Fahre mit der Maus über das Symbol, um Gerätename, Akkustand und Abfragealter zu sehen. Ein Klick öffnet die Übersicht mit dem Verbindungsstatus und dem zuletzt gelesenen Windows-Wert.
 
 ## Keine Akkuwarnung
 
@@ -29,7 +35,7 @@ Unter **Allgemein** die Warnung aktivieren und mit **Test** ausprobieren. In Win
 
 ## Schrift zu klein oder Widget schlecht lesbar
 
-Schrift und Batterie unter **Schrift & Batterie** anpassen. Das Desktop-Widget hat unter **Anzeige & Widget** zusätzliche Größen- und Deckkraftoptionen. Für deutliche Schrift die Gesamtdeckkraft hoch lassen und nur die Hintergrunddeckkraft reduzieren. Windows bestimmt die äußere Größe der Symbole im Infobereich.
+Zuerst **Erweiterte Einstellungen** aktivieren. Schrift und Batterie unter **Schrift & Batterie** anpassen. Das Desktop-Widget hat unter **Anzeige & Widget** zusätzliche Größen- und Deckkraftoptionen. Für deutliche Schrift die Gesamtdeckkraft hoch lassen und nur die Hintergrunddeckkraft reduzieren. Windows bestimmt die äußere Größe der Symbole im Infobereich.
 
 ## Bisher getestete Kopfhörer
 
