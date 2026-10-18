@@ -4,6 +4,11 @@
 
 Kopfhörer-Akku is a free, open-source Windows app by **Aldikiller**. It displays battery levels for up to two Bluetooth headphones in the system tray, a desktop widget, or both.
 
+## New in 1.6.1: widget audio selection
+
+Click a headphone icon, name or percentage in the desktop widget to select its audio output. A green check marks the active output, even without device icons. Dragging moves the widget without changing audio; double-click opens settings only. Selection also works with position locked. The widget shares the tray mappings and Audio quick selection setting.
+
+
 ## Download and setup
 
 1. Open the [latest release](https://github.com/Aldikiller/KopfhoererAkku/releases/latest) and download the installer or portable ZIP.
