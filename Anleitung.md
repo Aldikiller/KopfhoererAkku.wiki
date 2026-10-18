@@ -14,11 +14,13 @@ Der Installer hat den Autostart vorausgewählt. Er lässt sich später im Rechts
 
 ![Geräte und Einstellungen](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Einstellungen.png)
 
-## Neu in 1.4.0
+## Neu in 1.6.0: Audio-Direktwahl
 
-Ein Klick auf ein Akkusymbol im Infobereich öffnet die Geräteübersicht. Ein Doppelklick öffnet weiterhin die Einstellungen. Beide Geräte haben eigene Abfragezeiten. Frühere Werte sind nach einer Trennung als nicht aktuell erkennbar. Nach Standby, Entsperren und Bluetooth-Verbindungsänderungen erfolgen mehrere kurze Wiederholungsabfragen.
+Ein Klick auf das Akkusymbol wechselt die normale Windows-Audioausgabe zu diesem Kopfhörer. Der grüne Kreis mit weißem Häkchen zeigt die aktive Ausgabe. Eindeutige Geräte werden automatisch zugeordnet. Falls das nicht möglich ist: Rechtsklick → **Audio-Schnellauswahl**, Ausgang je Kopfhörer wählen und speichern. Eigene Zuordnungen bleiben erhalten. Dort lässt sich die Direktwahl auch ausschalten; dann öffnet ein Klick wieder die Übersicht.
 
-Windows kann Akkuwerte zwischenspeichern. Die angezeigte Zeit bezeichnet die letzte Windows-Abfrage, keine bestätigte neue Messung am Kopfhörer.
+Doppelklick öffnet die Einstellungen. Die Geräteübersicht ist per Rechtsklick erreichbar. Mikrofon und separates Kommunikationsgerät bleiben unverändert; Apps mit eigener fester Ausgabe können diese behalten.
+
+Akkuabfrage standardmäßig alle 30 Sekunden, einstellbar 30–300 Sekunden. Keine schnellen Zusatzabfragen oder Routine-Fortschrittsmeldungen. Windows kann Akkuwerte zwischenspeichern; die Abfragezeit bestätigt keine neue Messung am Kopfhörer.
 
 ## Symbole einstellen
 
