@@ -9,6 +9,16 @@ Kopfhörer-Akku is a free, open-source Windows app by **Aldikiller**. It display
 Click a headphone icon, name or percentage in the desktop widget to select its audio output. A green check marks the active output, even without device icons. Dragging moves the widget without changing audio; double-click opens settings only. Selection also works with position locked. The widget shares the tray mappings and Audio quick selection setting.
 
 
+## English screenshots — version 1.6.1
+
+These are actual English interface screenshots with example devices. [Full English guide](https://github.com/Aldikiller/KopfhoererAkku/blob/main/docs/README.en.md).
+
+![Settings in English](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Settings-1.6.1-en.png)
+
+![Quick audio selection in English](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Audio-Selection-1.6.1-en.png)
+
+![Device overview in English](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Device-Overview-1.6.1-en.png)
+
 ## Download and setup
 
 1. Open the [latest release](https://github.com/Aldikiller/KopfhoererAkku/releases/latest) and download the installer or portable ZIP.
@@ -20,11 +30,11 @@ Requires Windows 10 build 19041 or later, or Windows 11, x64, with .NET Framewor
 
 ## Switch to English
 
-Double-click a tray icon to open **Einstellungen**. Go to **Allgemein → Sprache / Language**, select **English**, then click **Speichern**. The interface changes immediately and remembers your choice. German is the default. English is available from version 1.2.0.
+Double-click a tray icon to open **Einstellungen**. In the simple view choose **Sprache / Language → English**, then click **Speichern (Save)**. In advanced settings the language menu is under **Allgemein (General)**. The interface changes immediately and remembers your choice. German is the default. English is available from version 1.2.0.
 
 ## New in 1.6.0: one-click audio switching
 
-Click a tray battery icon to switch Windows audio to that headphone. A green circle with a white check marks the active output. Unique device matches are assigned automatically. Otherwise right-click → **Audio quick selection**, select each output once and save. Manual assignments are preserved. Disabling quick selection restores single-click overview.
+Click a tray battery icon to switch Windows audio to that headphone. A green circle with a white check marks the active output. Unique device matches are assigned automatically. Otherwise right-click → **Quick audio selection**, select each output once and save. Manual assignments are preserved. Disabling quick selection restores single-click overview.
 
 Double-click opens settings; right-click gives access to the overview and mapping. Microphone and the separate communications device are unchanged. Apps with a fixed output may keep their own choice.
 
@@ -42,7 +52,7 @@ For the widget, open **Anzeige & Widget** before switching language, or the corr
 
 For a clear background, set background opacity and frame thickness to zero. Overall opacity also affects text and symbols. Drag the widget with the left mouse button to move it; double-click opens settings and right-click opens its menu.
 
-![Desktop widget](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Widget.png)
+![Desktop widget](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Widget-1.6.1-en.png)
 
 ## Battery levels and warnings
 
