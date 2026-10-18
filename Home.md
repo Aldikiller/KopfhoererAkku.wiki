@@ -4,11 +4,13 @@
 
 Ein kleines Windows-Tool von **Aldikiller**. Es zeigt den Akkustand von bis zu zwei Bluetooth-Kopfhörern neben der Uhr, als Desktop-Widget oder in beiden Ansichten. Kostenlos, ohne Werbung und Open Source.
 
-## Neu in 1.4.0
+## Neu in 1.6.0: Audioausgabe mit einem Klick
 
-Ein Klick auf ein Akkusymbol im Infobereich öffnet die Geräteübersicht. Ein Doppelklick öffnet weiterhin die Einstellungen. Beide Geräte haben eigene Abfragezeiten. Frühere Werte sind nach einer Trennung als nicht aktuell erkennbar. Nach Standby, Entsperren und Bluetooth-Verbindungsänderungen erfolgen mehrere kurze Wiederholungsabfragen.
+Ein Klick auf das Akkusymbol wechselt die normale Windows-Audioausgabe zu diesem Kopfhörer. Ein grüner Kreis mit weißem Häkchen zeigt die aktive Ausgabe. Eindeutig passende Geräte werden automatisch zugeordnet; sonst einmal per Rechtsklick unter **Audio-Schnellauswahl** auswählen. Doppelklick öffnet die Einstellungen, die Geräteübersicht bleibt per Rechtsklick erreichbar. Mikrofon und separates Kommunikationsgerät bleiben unverändert.
 
-Windows kann Akkuwerte zwischenspeichern. Die angezeigte Zeit bezeichnet die letzte Windows-Abfrage, keine bestätigte neue Messung am Kopfhörer.
+Akkuabfrage standardmäßig alle 30 Sekunden, einstellbar von 30 bis 300 Sekunden. Keine schnellen Zusatzabfragen oder Routine-Fortschrittsbanner. Update-Prüfung nur manuell oder optional beim Programmstart.
+
+[Anleitung zur Direktwahl](https://github.com/Aldikiller/KopfhoererAkku/blob/main/docs/AUDIO-QUICKSTART.md)
 
 ## Download
 
