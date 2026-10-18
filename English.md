@@ -17,9 +17,15 @@ Requires Windows 10 build 19041 or later, or Windows 11, x64, with .NET Framewor
 
 Double-click a tray icon to open **Einstellungen**. Go to **Allgemein → Sprache / Language**, select **English**, then click **Speichern**. The interface changes immediately and remembers your choice. German is the default. English is available from version 1.2.0.
 
+## New in 1.4.0
+
+Single-click a system tray battery icon to open the overview of both headphones. Double-click opens settings. Each device has its own query timestamp. Previous readings are marked as not current when disconnected. The app retries after resume, unlock and Bluetooth connection changes. Windows may cache battery values: the timestamp indicates the last Windows query, not a confirmed new measurement by the headphones.
+
 ## Customize the display
 
-Hover over a tray icon to see the device name and status. Double-click opens settings; right-click opens the menu. If an icon is hidden, look in the Windows tray overflow under **^**.
+Hover over a tray icon to see the device name, battery level and query age. Double-click opens settings; right-click opens the menu. If an icon is hidden, look in the Windows tray overflow under **^**.
+
+Settings open in a simple view. Select **Advanced settings** for the detailed controls below. Switching views preserves unsaved changes.
 
 Settings let you change device labels, colors, symbols, fonts, battery width, height, corner radius and outline thickness. Choose a battery with a number, or a number with a symbol. The live preview shows changes before you save. Windows controls the outer size of system-tray icons.
 
@@ -37,7 +43,7 @@ Your chosen color means connected; red means connected with at most 20% battery.
 
 Low-battery warnings require a confirmed connection and a battery value. Use the notification test in general settings. Windows Do Not Disturb may suppress notifications.
 
-If a device is missing, reconnect it in Windows, check both selected device entries and wait for the next polling interval. After standby, reconnect if necessary.
+If a device is missing, reconnect it in Windows, check both selected device entries and wait for the next polling interval. After standby, the app retries automatically for a short period. If values remain missing, reconnect the device and use **Refresh now**.
 
 ## Updates, privacy and removal
 
