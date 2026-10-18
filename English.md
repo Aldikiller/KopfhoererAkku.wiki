@@ -17,9 +17,13 @@ Requires Windows 10 build 19041 or later, or Windows 11, x64, with .NET Framewor
 
 Double-click a tray icon to open **Einstellungen**. Go to **Allgemein → Sprache / Language**, select **English**, then click **Speichern**. The interface changes immediately and remembers your choice. German is the default. English is available from version 1.2.0.
 
-## New in 1.4.0
+## New in 1.6.0: one-click audio switching
 
-Single-click a system tray battery icon to open the overview of both headphones. Double-click opens settings. Each device has its own query timestamp. Previous readings are marked as not current when disconnected. The app retries after resume, unlock and Bluetooth connection changes. Windows may cache battery values: the timestamp indicates the last Windows query, not a confirmed new measurement by the headphones.
+Click a tray battery icon to switch Windows audio to that headphone. A green circle with a white check marks the active output. Unique device matches are assigned automatically. Otherwise right-click → **Audio quick selection**, select each output once and save. Manual assignments are preserved. Disabling quick selection restores single-click overview.
+
+Double-click opens settings; right-click gives access to the overview and mapping. Microphone and the separate communications device are unchanged. Apps with a fixed output may keep their own choice.
+
+Battery checks default to 30 seconds, adjustable from 30 to 300 seconds, without rapid retries or routine progress banners. Update checks remain manual or optional at startup. Windows may cache battery values; query time does not confirm a fresh measurement by the headphone.
 
 ## Customize the display
 
@@ -43,7 +47,7 @@ Your chosen color means connected; red means connected with at most 20% battery.
 
 Low-battery warnings require a confirmed connection and a battery value. Use the notification test in general settings. Windows Do Not Disturb may suppress notifications.
 
-If a device is missing, reconnect it in Windows, check both selected device entries and wait for the next polling interval. After standby, the app retries automatically for a short period. If values remain missing, reconnect the device and use **Refresh now**.
+If a device is missing, reconnect it in Windows, check both selected device entries and wait for the next polling interval. The app uses the configured polling interval after standby, without rapid extra checks. If values remain missing, reconnect the device and use **Refresh now**.
 
 ## Updates, privacy and removal
 
