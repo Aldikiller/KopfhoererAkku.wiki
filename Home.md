@@ -24,4 +24,4 @@ Die Akkuwerte kommen von Windows. Nicht jedes Kopfhörermodell liefert passende 
 
 [Fehler melden oder eine Idee vorschlagen](https://github.com/Aldikiller/KopfhoererAkku/issues) · [Quellcode](https://github.com/Aldikiller/KopfhoererAkku) · [Datenschutz](https://github.com/Aldikiller/KopfhoererAkku/blob/main/PRIVACY.md)
 
-Das Projekt wurde mit KI-Unterstützung entwickelt. Es steht unter der [MIT-Lizenz](https://github.com/Aldikiller/KopfhoererAkku/blob/main/LICENSE). Gewährleistung und Haftung sind soweit gesetzlich zulässig ausgeschlossen; Einzelheiten stehen in den [Haftungshinweisen](https://github.com/Aldikiller/KopfhoererAkku/blob/main/DISCLAIMER.de.md).
+Es steht unter der [MIT-Lizenz](https://github.com/Aldikiller/KopfhoererAkku/blob/main/LICENSE). Gewährleistung und Haftung sind soweit gesetzlich zulässig ausgeschlossen; Einzelheiten stehen in den [Haftungshinweisen](https://github.com/Aldikiller/KopfhoererAkku/blob/main/DISCLAIMER.de.md).
