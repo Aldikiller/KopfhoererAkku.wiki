@@ -51,4 +51,4 @@ Uninstall the installed version through Windows Settings → Apps. Settings rema
 
 [Source code](https://github.com/Aldikiller/KopfhoererAkku) · [Privacy](https://github.com/Aldikiller/KopfhoererAkku/blob/main/PRIVACY.md) · [MIT license](https://github.com/Aldikiller/KopfhoererAkku/blob/main/LICENSE)
 
-Developed with AI assistance. Provided without warranty to the extent permitted by law.
+Provided without warranty to the extent permitted by law.
