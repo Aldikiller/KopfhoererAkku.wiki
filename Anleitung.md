@@ -14,9 +14,17 @@ Der Installer hat den Autostart vorausgewählt. Er lässt sich später im Rechts
 
 ![Geräte und Einstellungen](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Einstellungen.png)
 
+## Neu in 1.4.0
+
+Ein Klick auf ein Akkusymbol im Infobereich öffnet die Geräteübersicht. Ein Doppelklick öffnet weiterhin die Einstellungen. Beide Geräte haben eigene Abfragezeiten. Frühere Werte sind nach einer Trennung als nicht aktuell erkennbar. Nach Standby, Entsperren und Bluetooth-Verbindungsänderungen erfolgen mehrere kurze Wiederholungsabfragen.
+
+Windows kann Akkuwerte zwischenspeichern. Die angezeigte Zeit bezeichnet die letzte Windows-Abfrage, keine bestätigte neue Messung am Kopfhörer.
+
 ## Symbole einstellen
 
-Ein Doppelklick auf ein Symbol öffnet die Einstellungen. Beim Darüberfahren mit der Maus werden Gerätename und Status angezeigt. Ein Rechtsklick öffnet das Menü.
+Ein Doppelklick auf ein Symbol öffnet die Einstellungen. Beim Darüberfahren mit der Maus werden Gerätename, Akkustand und Abfragealter angezeigt. Ein Rechtsklick öffnet das Menü.
+
+Die Einstellungen starten in der einfachen Ansicht. Für die folgenden Detailregler oben **Erweiterte Einstellungen** aktivieren. Noch nicht gespeicherte Änderungen bleiben beim Umschalten erhalten.
 
 Unter **Namen & Anzeige** kannst du die beiden Kopfhörer benennen und Farbe und Zeichen wählen. Zur Wahl stehen unter anderem Kopfhörer, Musiknote, Lautsprecher oder ein eigener Buchstabe. Der Name in Windows bleibt dabei unverändert. Als Anzeige gibt es eine Batterie mit Zahl oder nur eine Zahl mit Zeichen.
 
@@ -42,7 +50,7 @@ Mit gedrückter linker Maustaste verschieben. Die Position wird gespeichert. Dop
 
 Unter **Allgemein** stellst du Akkuwarnung und Abfrageintervall ein. **Test** probiert die Windows-Benachrichtigung aus. Warnungen erscheinen nur bei bestätigter Verbindung; Windows kann sie bei „Nicht stören“ unterdrücken.
 
-Die Sprache wechselst du unter **Allgemein → Sprache / Language**. **English** wählen und **Speichern** anklicken. Die Auswahl bleibt erhalten.
+Die Sprache wechselst du unter **Allgemein → Sprache / Language**. **Deutsch, English, Español, Français oder Українська** wählen und **Speichern** anklicken. Die Auswahl bleibt erhalten.
 
 Unter **Updates** kannst du nach Versionen suchen. Die automatische Prüfung beim Programmstart ist freiwillig und zunächst ausgeschaltet. Updates werden nicht automatisch installiert. Bei einer Prüfung erhält GitHub die IP-Adresse und Programmversion, aber keine Gerätenamen oder Akkuwerte.
 
