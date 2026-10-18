@@ -1,0 +1,27 @@
+# Kopfhörer-Akku
+
+Ein kleines Windows-Tool von **Aldikiller**. Es zeigt den Akkustand von bis zu zwei Bluetooth-Kopfhörern neben der Uhr, als Desktop-Widget oder in beiden Ansichten. Kostenlos, ohne Werbung und Open Source.
+
+## Download
+
+**[Aktuelle Version herunterladen](https://github.com/Aldikiller/KopfhoererAkku/releases/latest)** – dort findest du den Installer und die portable ZIP.
+
+Du brauchst Windows 10 ab Version 2004 (Build 19041) oder Windows 11, jeweils in 64 Bit, und .NET Framework 4.8. Die Downloads sind derzeit nicht digital signiert; Windows kann einen Warnhinweis anzeigen.
+
+![Desktop-Widget](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Widget.png)
+
+## Hilfe
+
+- [[Installation und Bedienung|Anleitung]] – erste Schritte, Symbole und Widget einstellen.
+- [[Probleme und getestete Kopfhörer|Problemloesung]] – fehlende Akkuwerte, Verbindungen und Rückmeldungen.
+- [[English guide|English]] – installation, settings and troubleshooting.
+
+## Was das Tool kann
+
+Eigene Gerätenamen, Farben, Zeichen, Schriftarten und Batterieformen; eine Livevorschau, Akkuwarnungen und optionaler Autostart. Das Widget lässt sich in Größe, Position, Transparenz und Anordnung anpassen. Eine freiwillige Update-Prüfung führt zur GitHub-Downloadseite und ist zunächst ausgeschaltet.
+
+Die Akkuwerte kommen von Windows. Nicht jedes Kopfhörermodell liefert passende Daten. Bisher wurden JBL Live 770NC und JLab Rewind 2 getestet.
+
+[Fehler melden oder eine Idee vorschlagen](https://github.com/Aldikiller/KopfhoererAkku/issues) · [Quellcode](https://github.com/Aldikiller/KopfhoererAkku) · [Datenschutz](https://github.com/Aldikiller/KopfhoererAkku/blob/main/PRIVACY.md)
+
+Das Projekt wurde mit KI-Unterstützung entwickelt. Es steht unter der [MIT-Lizenz](https://github.com/Aldikiller/KopfhoererAkku/blob/main/LICENSE). Gewährleistung und Haftung sind soweit gesetzlich zulässig ausgeschlossen; Einzelheiten stehen in den [Haftungshinweisen](https://github.com/Aldikiller/KopfhoererAkku/blob/main/DISCLAIMER.de.md).
