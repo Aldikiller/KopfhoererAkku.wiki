@@ -4,7 +4,11 @@
 
 Ein kleines Windows-Tool von **Aldikiller**. Es zeigt den Akkustand von bis zu zwei Bluetooth-Kopfhörern neben der Uhr, als Desktop-Widget oder in beiden Ansichten. Kostenlos, ohne Werbung und Open Source.
 
-## Neu in 1.6.0: Audioausgabe mit einem Klick
+## Neu in 1.6.1: Direktwahl im Widget
+
+Ein Klick auf Symbol, Namen oder Prozentwert im Desktop-Widget wählt diesen Kopfhörer als Audioausgabe. Das grüne Häkchen zeigt die aktive Ausgabe, auch ohne Gerätesymbole. Ziehen verschiebt das Widget ohne Audio-Wechsel; Doppelklick öffnet nur die Einstellungen. Die Auswahl funktioniert auch bei gesperrter Position. Es gelten dieselben Zuordnungen und derselbe Schalter **Audio-Schnellauswahl** wie im Infobereich.
+
+## Audioausgabe mit einem Klick (seit 1.6.0)
 
 Ein Klick auf das Akkusymbol wechselt die normale Windows-Audioausgabe zu diesem Kopfhörer. Ein grüner Kreis mit weißem Häkchen zeigt die aktive Ausgabe. Eindeutig passende Geräte werden automatisch zugeordnet; sonst einmal per Rechtsklick unter **Audio-Schnellauswahl** auswählen. Doppelklick öffnet die Einstellungen, die Geräteübersicht bleibt per Rechtsklick erreichbar. Mikrofon und separates Kommunikationsgerät bleiben unverändert.
 
