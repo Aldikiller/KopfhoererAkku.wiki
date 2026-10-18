@@ -4,6 +4,12 @@
 
 Ein kleines Windows-Tool von **Aldikiller**. Es zeigt den Akkustand von bis zu zwei Bluetooth-Kopfhörern neben der Uhr, als Desktop-Widget oder in beiden Ansichten. Kostenlos, ohne Werbung und Open Source.
 
+## Neu in 1.4.0
+
+Ein Klick auf ein Akkusymbol im Infobereich öffnet die Geräteübersicht. Ein Doppelklick öffnet weiterhin die Einstellungen. Beide Geräte haben eigene Abfragezeiten. Frühere Werte sind nach einer Trennung als nicht aktuell erkennbar. Nach Standby, Entsperren und Bluetooth-Verbindungsänderungen erfolgen mehrere kurze Wiederholungsabfragen.
+
+Windows kann Akkuwerte zwischenspeichern. Die angezeigte Zeit bezeichnet die letzte Windows-Abfrage, keine bestätigte neue Messung am Kopfhörer.
+
 ## Download
 
 **[Aktuelle Version herunterladen](https://github.com/Aldikiller/KopfhoererAkku/releases/latest)** – dort findest du den Installer und die portable ZIP.
