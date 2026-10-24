@@ -1,8 +1,10 @@
+> BleAirDock was previously called Kopfhörer-Akku. Version 1.7.0 introduces the approved logo and new name; existing settings, device assignments and update URLs remain compatible.
+
 # English guide
 
-**Current version: 1.6.5**
+**Current version: 1.7.0**
 
-## New in 1.6.5
+## New in 1.7.0
 
 - Standard and Tiny widgets: two clickable icons, adjustable size, layout, fonts, colors and transparency. Tiny shows device names and status on hover; optional screen-edge snapping. Hide / show widget is available in the menu, with tray access retained while hidden.
 
@@ -19,7 +21,7 @@
 
 [[Home|Home]] · [[German instructions|Anleitung]] · [[Troubleshooting in German|Problemloesung]]
 
-Kopfhörer-Akku is a free, open-source Windows app by **Aldikiller**. It displays battery levels for up to two Bluetooth headphones in the system tray, a desktop widget, or both.
+BleAirDock is a free, open-source Windows app by **Aldikiller**. It displays battery levels for up to two Bluetooth headphones in the system tray, a desktop widget, or both.
 
 ## Since 1.6.1: widget audio selection
 
