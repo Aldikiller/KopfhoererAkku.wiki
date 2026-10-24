@@ -1,8 +1,14 @@
-# Kopfhörer-Akku
+# BleAirDock 1.7.0
 
-**Aktuelle Version: 1.6.5**
+![BleAirDock](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/assets/logo.svg)
 
-## Neu in 1.6.5
+Bisher Kopfhörer-Akku: neuer Name, neues Logo, gleiche Funktionen. Einstellungen und Gerätezuordnungen bleiben beim Installer-Update erhalten. Die bisherige Repository-Adresse bleibt für Updates gültig.
+
+# BleAirDock
+
+**Aktuelle Version: 1.7.0**
+
+## Neu in 1.7.0
 
 - Standard- und Tiny-Widget: zwei anklickbare Symbole, Größe, Anordnung, Schriften, Farben und Transparenz einstellbar. Tiny zeigt Gerätenamen und Status per Mouseover; optionales Einrasten am Bildschirmrand. Widget ausblenden / anzeigen ist im Menü erreichbar; beim Ausblenden bleibt ein Tray-Symbol verfügbar.
 
@@ -19,7 +25,7 @@
 
 [Aktuelle Anleitung](https://github.com/Aldikiller/KopfhoererAkku/blob/main/docs/README.de.md)
 
-<img src="https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/logo.png" width="96" height="96" alt="Kopfhörer-Akku Logo">
+<img src="https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/logo.png" width="96" height="96" alt="BleAirDock Logo">
 
 Ein kleines Windows-Tool von **Aldikiller**. Es zeigt den Akkustand von bis zu zwei Bluetooth-Kopfhörern neben der Uhr, als Desktop-Widget oder in beiden Ansichten. Kostenlos, ohne Werbung und Open Source.
 
