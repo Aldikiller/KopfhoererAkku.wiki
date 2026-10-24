@@ -1,8 +1,26 @@
 # Installation und Bedienung
 
+**Aktuelle Version: 1.6.5**
+
+## Neu in 1.6.5
+
+- Standard- und Tiny-Widget: zwei anklickbare Symbole, Größe, Anordnung, Schriften, Farben und Transparenz einstellbar. Tiny zeigt Gerätenamen und Status per Mouseover; optionales Einrasten am Bildschirmrand. Widget ausblenden / anzeigen ist im Menü erreichbar; beim Ausblenden bleibt ein Tray-Symbol verfügbar.
+
+- Warnungen je Kopfhörer mit eigener Schwelle und Pulsfarbe. Leuchtwarnung: 1–90 %, Pulsdauer 1–10 Sekunden, Stärke 10–100 % oder Dauerleuchten. Der 30-Sekunden-Test zeigt das echte Tray-Symbol. Warnpause für 30, 60 oder 120 Minuten; keine zusätzlichen Bluetooth-Abfragen.
+
+- Drei frei definierbare Tastenkürzel: Wechseln, Kopfhörer 1 aktivieren, Kopfhörer 2 aktivieren. Strg, Alt, Umschalt und Win mit A–Z kombinierbar. Zunächst ausgeschaltet; belegte Kombinationen werden gemeldet.
+
+- Lautstärke je Kopfhörer ist freiwillig: ersten Zielwert festlegen, danach merkt sich die App beim Verlassen eines Geräts dessen Lautstärke und stellt sie bei der Audio-Direktwahl wieder her. Stummschaltung und Mikrofon bleiben unverändert.
+
+- Eigene PNG-/ICO-Symbole unter Namen & Anzeige → Symbol wählen. Fünf Vorlagen als SVG und PNG liegen unter docs/symbols. SVG dient als bearbeitbare Vorlage; importiert wird PNG/ICO. Tiny kann nur das Bildsymbol zeigen. Tray-Symbole werden für kleine Größen kontrastreicher dargestellt; das Widget behält die Originalfarben.
+
+- Statusmeldungen unterscheiden Nicht verbunden, Verbindung unbekannt, Windows liefert keinen Akkustand und Abfrage fehlgeschlagen. Gespeicherte Werte werden nicht als aktuelle Messung ausgegeben.
+
+
+
 [[Startseite|Home]] · [[Problemlösung|Problemloesung]] · [[English|English]]
 
-## Neu in 1.6.1: Direktwahl im Widget
+## Seit 1.6.1: Direktwahl im Widget
 
 Ein Klick auf Symbol, Namen oder Prozentwert im Desktop-Widget wählt diesen Kopfhörer als Audioausgabe. Das grüne Häkchen zeigt die aktive Ausgabe, auch ohne Gerätesymbole. Ziehen verschiebt das Widget ohne Audio-Wechsel; Doppelklick öffnet nur die Einstellungen. Die Auswahl funktioniert auch bei gesperrter Position. Es gelten dieselben Zuordnungen und derselbe Schalter **Audio-Schnellauswahl** wie im Infobereich.
 
