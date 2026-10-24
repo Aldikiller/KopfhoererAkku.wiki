@@ -1,10 +1,27 @@
 # English guide
 
+**Current version: 1.6.5**
+
+## New in 1.6.5
+
+- Standard and Tiny widgets: two clickable icons, adjustable size, layout, fonts, colors and transparency. Tiny shows device names and status on hover; optional screen-edge snapping. Hide / show widget is available in the menu, with tray access retained while hidden.
+
+- Per-headphone warnings with individual thresholds and pulse colors. Pulse warning: 1–90%, period 1–10 seconds, intensity 10–100%, or steady glow. The 30-second test uses the actual tray icon. Pause warnings for 30, 60 or 120 minutes. No extra Bluetooth queries.
+
+- Three customizable shortcuts: toggle, activate headphone 1, activate headphone 2. Combine Ctrl, Alt, Shift and Win with A–Z. Initially disabled; unavailable combinations are reported.
+
+- Per-headphone volume memory is optional: set the initial target, then the app remembers the volume when leaving a device and restores it during one-click audio selection. Mute and microphone settings stay unchanged.
+
+- Import PNG/ICO device images under Names & display → Choose icon. Five SVG and PNG examples are included in docs/symbols. SVG is editable source; PNG/ICO is imported. Tiny can show just the image. Tray images use higher contrast at small sizes; widget images retain their original colors.
+
+- Status messages distinguish not connected, unknown connection, Windows provides no battery level, and query failed. Cached values are never presented as a confirmed current measurement.
+
+
 [[Home|Home]] · [[German instructions|Anleitung]] · [[Troubleshooting in German|Problemloesung]]
 
 Kopfhörer-Akku is a free, open-source Windows app by **Aldikiller**. It displays battery levels for up to two Bluetooth headphones in the system tray, a desktop widget, or both.
 
-## New in 1.6.1: widget audio selection
+## Since 1.6.1: widget audio selection
 
 Click a headphone icon, name or percentage in the desktop widget to select its audio output. A green check marks the active output, even without device icons. Dragging moves the widget without changing audio; double-click opens settings only. Selection also works with position locked. The widget shares the tray mappings and Audio quick selection setting.
 
