@@ -1,6 +1,6 @@
 # BleAirDock 1.7.0
 
-![BleAirDock](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/assets/logo.svg)
+![BleAirDock](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/v1.7.0/assets/logo.svg)
 
 Bisher Kopfhörer-Akku: neuer Name, neues Logo, gleiche Funktionen. Einstellungen und Gerätezuordnungen bleiben beim Installer-Update erhalten. Die bisherige Repository-Adresse bleibt für Updates gültig.
 
