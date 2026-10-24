@@ -1,8 +1,10 @@
+> BleAirDock hieß bisher Kopfhörer-Akku. Version 1.7.0 bringt den neuen Namen und das freigegebene Logo; Einstellungen, Zuordnungen und Update-Adressen bleiben kompatibel.
+
 # Probleme und getestete Kopfhörer
 
-**Aktuelle Version: 1.6.5**
+**Aktuelle Version: 1.7.0**
 
-## Neu in 1.6.5
+## Neu in 1.7.0
 
 - Standard- und Tiny-Widget: zwei anklickbare Symbole, Größe, Anordnung, Schriften, Farben und Transparenz einstellbar. Tiny zeigt Gerätenamen und Status per Mouseover; optionales Einrasten am Bildschirmrand. Widget ausblenden / anzeigen ist im Menü erreichbar; beim Ausblenden bleibt ein Tray-Symbol verfügbar.
 
