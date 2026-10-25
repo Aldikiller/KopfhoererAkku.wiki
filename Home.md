@@ -1,4 +1,4 @@
-# BleAirDock 1.7.0
+# BleAirDock 1.7.1
 
 ![BleAirDock](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/v1.7.0/assets/logo.svg)
 
@@ -6,7 +6,11 @@ Bisher Kopfhörer-Akku: neuer Name, neues Logo, gleiche Funktionen. Einstellunge
 
 # BleAirDock
 
-**Aktuelle Version: 1.7.0**
+**Aktuelle Version: 1.7.1**
+
+## Neu in 1.7.1
+
+Neustart ist im Rechtsklickmenü von Infobereich und Widget verfügbar. Über BleAirDock und die Update-Suche befinden sich in den Einstellungen. Beide Windows-Bluetooth-Quellen werden bei der regulären Abfrage berücksichtigt; Widget und Infobereich verwenden denselben Anzeigestand. Die kleinen Kopfhörer- und Musiknotensymbole sind klarer gestaltet. Das eingestellte Abfrageintervall bleibt erhalten.
 
 ## Neu in 1.7.0
 
