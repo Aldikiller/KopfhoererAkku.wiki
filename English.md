@@ -2,7 +2,11 @@
 
 # English guide
 
-**Current version: 1.7.1**
+**Current version: 1.8.0**
+
+## New in 1.8.0
+
+Compact context menu: Audio output, Show/hide widget, Settings, More actions and Exit. Settings → Controls groups audio mapping, shortcuts, volume and startup. Optional wheel control changes the assigned headphone by 2% per step over its tray icon or widget entry without switching outputs. Optional full-screen hiding restores the widget afterwards and preserves manual hiding. Both options start disabled. Full documentation remains included.
 
 ## New in 1.7.1
 
@@ -49,7 +53,7 @@ These are actual English interface screenshots with example devices. [Full Engli
 3. Turn on your headphones and connect them to Windows.
 4. Select up to two devices in the app and click **Übernehmen** (Apply). If there are duplicate entries, choose the entry showing a battery level.
 
-Requires Windows 10 build 19041 or later, or Windows 11, x64, with .NET Framework 4.8. Downloads are currently unsigned and Windows may display a warning. The installer selects startup with Windows by default; you can change this in the app’s right-click menu.
+Requires Windows 10 build 19041 or later, or Windows 11, x64, with .NET Framework 4.8. Downloads are currently unsigned and Windows may display a warning. The installer selects startup with Windows by default; you can change this under Settings → Controls.
 
 ## Switch to English
 
@@ -57,7 +61,7 @@ Double-click a tray icon to open **Einstellungen**. In the simple view choose **
 
 ## New in 1.6.0: one-click audio switching
 
-Click a tray battery icon to switch Windows audio to that headphone. A green circle with a white check marks the active output. Unique device matches are assigned automatically. Otherwise right-click → **Quick audio selection**, select each output once and save. Manual assignments are preserved. Disabling quick selection restores single-click overview.
+Click a tray battery icon to switch Windows audio to that headphone. A green circle with a white check marks the active output. Unique device matches are assigned automatically. Otherwise open **Settings → Controls → Quick audio selection**, select each output once and save. Manual assignments are preserved. Disabling quick selection restores single-click overview.
 
 Double-click opens settings; right-click gives access to the overview and mapping. Microphone and the separate communications device are unchanged. Apps with a fixed output may keep their own choice.
 
