@@ -2,7 +2,11 @@
 
 # Installation und Bedienung
 
-**Aktuelle Version: 1.7.1**
+**Aktuelle Version: 1.8.0**
+
+## Neu in 1.8.0
+
+Das kompakte Rechtsklickmenü enthält Audioausgabe, Widget anzeigen/ausblenden, Einstellungen, Weitere Aktionen und Beenden. Audiozuordnung, Tastenkürzel, Lautstärke und Autostart sind unter Einstellungen → Bedienung gebündelt. Dort lassen sich Mausrad-Lautstärke (2 % pro Schritt über dem Gerätesymbol) und automatisches Widget-Ausblenden bei Vollbild einschalten. Beide Optionen sind zunächst aus; manuelles Ausblenden bleibt bestehen.
 
 ## Neu in 1.7.1
 
@@ -39,13 +43,13 @@ Ein Klick auf Symbol, Namen oder Prozentwert im Desktop-Widget wählt diesen Kop
 4. Im Tool bis zu zwei Geräte auswählen und **Übernehmen** anklicken. Taucht ein Gerät mehrfach auf, den Eintrag mit Akkustand nehmen.
 5. Fehlen die Symbole neben der Uhr, im ausgeblendeten Infobereich unter **^** nachsehen und die Symbole herausziehen.
 
-Der Installer hat den Autostart vorausgewählt. Er lässt sich später im Rechtsklick-Menü ein- und ausschalten.
+Der Installer hat den Autostart vorausgewählt. Er lässt sich unter Einstellungen → Bedienung ein- und ausschalten.
 
 ![Geräte und Einstellungen](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/main/docs/Einstellungen.png)
 
 ## Neu in 1.6.0: Audio-Direktwahl
 
-Ein Klick auf das Akkusymbol wechselt die normale Windows-Audioausgabe zu diesem Kopfhörer. Der grüne Kreis mit weißem Häkchen zeigt die aktive Ausgabe. Eindeutige Geräte werden automatisch zugeordnet. Falls das nicht möglich ist: Rechtsklick → **Audio-Schnellauswahl**, Ausgang je Kopfhörer wählen und speichern. Eigene Zuordnungen bleiben erhalten. Dort lässt sich die Direktwahl auch ausschalten; dann öffnet ein Klick wieder die Übersicht.
+Ein Klick auf das Akkusymbol wechselt die normale Windows-Audioausgabe zu diesem Kopfhörer. Der grüne Kreis mit weißem Häkchen zeigt die aktive Ausgabe. Eindeutige Geräte werden automatisch zugeordnet. Falls das nicht möglich ist: **Einstellungen → Bedienung → Audio-Schnellauswahl**, Ausgang je Kopfhörer wählen und speichern. Eigene Zuordnungen bleiben erhalten. Dort lässt sich die Direktwahl auch ausschalten; dann öffnet ein Klick wieder die Übersicht.
 
 Doppelklick öffnet die Einstellungen. Die Geräteübersicht ist per Rechtsklick erreichbar. Mikrofon und separates Kommunikationsgerät bleiben unverändert; Apps mit eigener fester Ausgabe können diese behalten.
 
