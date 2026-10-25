@@ -1,4 +1,4 @@
-# BleAirDock 1.7.1
+# BleAirDock 1.8.0
 
 ![BleAirDock](https://raw.githubusercontent.com/Aldikiller/KopfhoererAkku/v1.7.0/assets/logo.svg)
 
@@ -6,7 +6,11 @@ Bisher Kopfhörer-Akku: neuer Name, neues Logo, gleiche Funktionen. Einstellunge
 
 # BleAirDock
 
-**Aktuelle Version: 1.7.1**
+**Aktuelle Version: 1.8.0**
+
+## Neu in 1.8.0
+
+Kompaktes Rechtsklickmenü: Audioausgabe, Widget anzeigen/ausblenden, Einstellungen, Weitere Aktionen und Beenden. Unter Einstellungen → Bedienung liegen Audio-Schnellauswahl, Tastenkürzel, Lautstärke und Autostart. Optional: Mausrad über dem Gerätesymbol ändert dessen Lautstärke um 2 % pro Schritt. Optional: Widget bei Vollbild auf seinem Bildschirm ausblenden und danach wiederherstellen. Beide Optionen sind zunächst aus. Die vollständige Dokumentation bleibt enthalten.
 
 ## Neu in 1.7.1
 
@@ -39,7 +43,7 @@ Ein Klick auf Symbol, Namen oder Prozentwert im Desktop-Widget wählt diesen Kop
 
 ## Audioausgabe mit einem Klick (seit 1.6.0)
 
-Ein Klick auf das Akkusymbol wechselt die normale Windows-Audioausgabe zu diesem Kopfhörer. Ein grüner Kreis mit weißem Häkchen zeigt die aktive Ausgabe. Eindeutig passende Geräte werden automatisch zugeordnet; sonst einmal per Rechtsklick unter **Audio-Schnellauswahl** auswählen. Doppelklick öffnet die Einstellungen, die Geräteübersicht bleibt per Rechtsklick erreichbar. Mikrofon und separates Kommunikationsgerät bleiben unverändert.
+Ein Klick auf das Akkusymbol wechselt die normale Windows-Audioausgabe zu diesem Kopfhörer. Ein grüner Kreis mit weißem Häkchen zeigt die aktive Ausgabe. Eindeutig passende Geräte werden automatisch zugeordnet; sonst unter **Einstellungen → Bedienung → Audio-Schnellauswahl** auswählen. Doppelklick öffnet die Einstellungen, die Geräteübersicht bleibt per Rechtsklick erreichbar. Mikrofon und separates Kommunikationsgerät bleiben unverändert.
 
 Akkuabfrage standardmäßig alle 30 Sekunden, einstellbar von 30 bis 300 Sekunden. Keine schnellen Zusatzabfragen oder Routine-Fortschrittsbanner. Update-Prüfung nur manuell oder optional beim Programmstart.
 
