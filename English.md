@@ -2,7 +2,11 @@
 
 # English guide
 
-**Current version: 1.7.0**
+**Current version: 1.7.1**
+
+## New in 1.7.1
+
+Restart is available in the tray and widget menus. About BleAirDock and update checks are in Settings. Both Windows Bluetooth connection sources are checked during the normal scan; the tray and widget share one display state. Compact headphone and music-note icons are clearer. The configured polling interval is retained.
 
 ## New in 1.7.0
 
