@@ -2,7 +2,11 @@
 
 # Probleme und getestete Kopfhörer
 
-**Aktuelle Version: 1.7.0**
+**Aktuelle Version: 1.8.0**
+
+## Bedienung ab 1.8.0
+
+Audiozuordnung, Tastenkürzel, Lautstärke und Autostart liegen unter Einstellungen → Bedienung. Die Geräteübersicht und Neustart findest du unter Rechtsklick → Weitere Aktionen. Mausrad-Lautstärke und Vollbild-Ausblenden des Widgets sind optional und zunächst aus. Für die Mausradsteuerung muss dem Kopfhörer ein aktiver Windows-Audioausgang zugeordnet sein. Das Widget wird nur bei Vollbild auf seinem Bildschirm ausgeblendet; manuelles Ausblenden bleibt erhalten.
 
 ## Neu in 1.7.0
 
